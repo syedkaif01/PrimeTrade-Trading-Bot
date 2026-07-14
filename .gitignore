@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+logs/*.log
+logs/*.txt
+!logs/.gitkeep
+
+# Trade history
+history/*.csv
+history/*.json
+!history/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
